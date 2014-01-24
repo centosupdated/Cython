@@ -13,7 +13,7 @@
 Name:		Cython
 Version:	0.19
 ##Release:	4.b3%{?dist}
-Release:	1%{?dist}
+Release:	3%{?dist}
 Summary:	A language for writing Python extension modules
 
 %define upstreamversion %{version}
@@ -140,6 +140,12 @@ popd
 
 
 %changelog
+* Fri Jan 24 2014 Daniel Mach <dmach@redhat.com> - 0.19-3
+- Mass rebuild 2014-01-24
+
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 0.19-2
+- Mass rebuild 2013-12-27
+
 * Fri Apr 19 2013 nbecker <ndbecker2@gmail.com> - 0.19-1
 - Update to 0.19
 
