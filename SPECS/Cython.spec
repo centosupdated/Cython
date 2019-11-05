@@ -118,8 +118,8 @@ rm -rf %{buildroot}%{python2_sitelib}/setuptools/tests
 
 %changelog
 * Wed Apr 03 2019 Tomas Orsava <torsava@redhat.com> - 0.28.1-7
-- Bumping due to problems with modular RPM upgrade path (#1695587)
-- Related: rhbz#1693974
+- Bumping due to problems with modular RPM upgrade path
+- Resolves: rhbz#1695587
 
 * Wed Dec 12 2018 Charalampos Stratakis <cstratak@redhat.com> - 0.28.1-6
 - Replace GCC's attribute optimize("Os") by the better supported and similar (cold).
